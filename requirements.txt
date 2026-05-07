@@ -1,0 +1,8 @@
+numpy>=1.21.0
+matplotlib>=3.5.0
+sympy>=1.10.0
+scipy>=1.7.0
+
+
+pip install -r requirements.txt
+python p_ma_lab_2_1.py
